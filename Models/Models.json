@@ -1,7 +1,7 @@
 {
   "claude-haiku-4-5": {
     "model": "claude-haiku-4-5",
-    "alias": "haiku",
+    "alias": "haiku45",
     "parent": "Anthropic",
     "model_category": "LLM",
     "family": "anthropic",
@@ -15,9 +15,30 @@
     "token_costs": "$1.00/$5.00 per 1M tokens",
     "vision": 1,
     "available": 1,
+    "enabled": 0,
+    "reasoning": true,
+    "info_updated": "2026-11-30"
+  },
+  "claude-haiku-5-5": {
+    "model": "claude-haiku-5-5",
+    "alias": "haiku",
+    "parent": "Anthropic",
+    "model_category": "LLM",
+    "family": "anthropic",
+    "series": "claude55",
+    "description": "Claude Haiku 5.5 - Fast model for responsive assistance, classification, and lightweight agents",
+    "data_cutoff_date": "2026-06",
+    "url": "https://api.anthropic.com/v1",
+    "apikey": "ANTHROPIC_API_KEY",
+    "context_window": 1000000,
+    "max_output_tokens": 128000,
+    "token_costs": "$0.10/$0.50 per 1M tokens",
+    "vision": 1,
+    "available": 5,
     "enabled": 1,
     "reasoning": true,
-    "info_updated": "2026-09-29"
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
   },
   "claude-opus-4-6": {
     "model": "claude-opus-4-6",
@@ -35,9 +56,9 @@
     "token_costs": "$5.00/$25.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "claude-opus-4-7": {
     "model": "claude-opus-4-7",
@@ -55,10 +76,10 @@
     "token_costs": "$5.00/$25.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-05-23"
+    "info_updated": "2026-11-30"
   },
   "claude-opus-4-8": {
     "model": "claude-opus-4-8",
@@ -76,10 +97,10 @@
     "token_costs": "$5.00/$25.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-07-12"
+    "info_updated": "2026-11-30"
   },
   "claude-opus-5": {
     "model": "claude-opus-5",
@@ -97,10 +118,10 @@
     "token_costs": "$5.00/$25.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "claude-opus-5-5": {
     "model": "claude-opus-5-5",
@@ -139,9 +160,9 @@
     "token_costs": "$3.00/$15.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "claude-sonnet-5": {
     "model": "claude-sonnet-5",
@@ -159,10 +180,10 @@
     "token_costs": "$2.00/$10.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "claude-sonnet-5-5": {
     "model": "claude-sonnet-5-5",
@@ -193,7 +214,7 @@
     "family": "anthropic",
     "series": "claude5",
     "description": "Claude Fable 5 - Model for creative writing, analysis, and controlled agent workflows",
-    "data_cutoff_date": null,
+    "data_cutoff_date": "2026-01-31",
     "url": "https://api.anthropic.com/v1",
     "apikey": "ANTHROPIC_API_KEY",
     "context_window": 1000000,
@@ -201,14 +222,14 @@
     "token_costs": "$10.00/$50.00 per 1M tokens",
     "vision": 1,
     "available": 8,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-07-12"
+    "info_updated": "2026-11-30"
   },
   "claude-fable-5-1": {
     "model": "claude-fable-5-1",
-    "alias": "fable",
+    "alias": "fable51",
     "parent": "Anthropic",
     "model_category": "LLM",
     "family": "anthropic",
@@ -222,10 +243,31 @@
     "token_costs": "$10.00/$50.00 per 1M tokens",
     "vision": 1,
     "available": 5,
+    "enabled": 0,
+    "reasoning": true,
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
+  },
+  "claude-fable-5-2": {
+    "model": "claude-fable-5-2",
+    "alias": "fable",
+    "parent": "Anthropic",
+    "model_category": "LLM",
+    "family": "anthropic",
+    "series": "claude52",
+    "description": "Claude Fable 5.2 - Model for demanding reasoning and long-horizon agentic work",
+    "data_cutoff_date": "2026-06",
+    "url": "https://api.anthropic.com/v1",
+    "apikey": "ANTHROPIC_API_KEY",
+    "context_window": 1000000,
+    "max_output_tokens": 128000,
+    "token_costs": "$8.00/$40.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
     "enabled": 1,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "claude-cli": {
     "model": "claude-cli",
@@ -294,18 +336,18 @@
     "family": "google",
     "series": "gemini",
     "description": "Gemini 2.5 Flash with image generation capability - first Gemini with image output",
-    "data_cutoff_date": "2024-06",
+    "data_cutoff_date": "2025-06",
     "url": "https://generativelanguage.googleapis.com/v1beta",
     "apikey": "GEMINI_API_KEY",
-    "context_window": 32768,
+    "context_window": 65536,
     "max_output_tokens": 32768,
     "token_costs": "$0.30/$30.00 per 1M tokens",
     "vision": 1,
     "available": 1,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "image_generation": 1,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "gemini-embedding-001": {
     "model": "gemini-embedding-001",
@@ -361,9 +403,9 @@
     "token_costs": "$0.25/$1.50 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-05-23"
+    "info_updated": "2026-11-30"
   },
   "gemini-3.5-flash-lite": {
     "model": "gemini-3.5-flash-lite",
@@ -401,9 +443,9 @@
     "token_costs": "$1.50/$9.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-05-23"
+    "info_updated": "2026-11-30"
   },
   "gemini-3.8-flash": {
     "model": "gemini-3.8-flash",
@@ -424,6 +466,86 @@
     "enabled": 1,
     "reasoning": true,
     "info_updated": "2026-09-29"
+  },
+  "gemini-4-argon": {
+    "model": "gemini-4-argon",
+    "alias": "argon",
+    "parent": "Google",
+    "model_category": "LLM",
+    "family": "google",
+    "series": "gemini",
+    "description": "Gemini 4 Argon - Flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
+    "data_cutoff_date": "2026-03",
+    "url": "https://generativelanguage.googleapis.com/v1beta",
+    "apikey": "GEMINI_API_KEY",
+    "context_window": 1048576,
+    "max_output_tokens": 32768,
+    "token_costs": "$2.00/$10.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 1,
+    "reasoning": true,
+    "info_updated": "2026-11-30"
+  },
+  "gemini-4-carbon": {
+    "model": "gemini-4-carbon",
+    "alias": "carbon",
+    "parent": "Google",
+    "model_category": "LLM",
+    "family": "google",
+    "series": "gemini",
+    "description": "Gemini 4 Carbon - Most capable reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
+    "data_cutoff_date": "2026-03",
+    "url": "https://generativelanguage.googleapis.com/v1beta",
+    "apikey": "GEMINI_API_KEY",
+    "context_window": 1048576,
+    "max_output_tokens": 32768,
+    "token_costs": "$2.00/$10.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 1,
+    "reasoning": true,
+    "info_updated": "2026-11-30"
+  },
+  "gemini-4-hydrogen": {
+    "model": "gemini-4-hydrogen",
+    "alias": "hydrogen",
+    "parent": "Google",
+    "model_category": "LLM",
+    "family": "google",
+    "series": "gemini",
+    "description": "Gemini 4 Hydrogen - Model for everyday coding and agentic workflows, with four thinking levels",
+    "data_cutoff_date": "2026-03",
+    "url": "https://generativelanguage.googleapis.com/v1beta",
+    "apikey": "GEMINI_API_KEY",
+    "context_window": 1048576,
+    "max_output_tokens": 65536,
+    "token_costs": "$1.50/$7.50 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 1,
+    "reasoning": true,
+    "info_updated": "2026-11-30"
+  },
+  "gemini-4-neon": {
+    "model": "gemini-4-neon",
+    "alias": "neon",
+    "parent": "Google",
+    "model_category": "LLM",
+    "family": "google",
+    "series": "gemini",
+    "description": "Gemini 4 Neon - Model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels",
+    "data_cutoff_date": "2026-03",
+    "url": "https://generativelanguage.googleapis.com/v1beta",
+    "apikey": "GEMINI_API_KEY",
+    "context_window": 1048576,
+    "max_output_tokens": 65536,
+    "token_costs": "$3.00/$15.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 1,
+    "reasoning": true,
+    "info_updated": "2026-11-30"
   },
   "gemma3:12b": {
     "model": "gemma3:12b",
@@ -556,9 +678,9 @@
     "token_costs": "$2.50/$15.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-07-12"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.4-mini": {
     "model": "gpt-5.4-mini",
@@ -576,9 +698,9 @@
     "token_costs": "$0.75/$4.50 per 1M tokens",
     "vision": 1,
     "available": 1,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.4-nano": {
     "model": "gpt-5.4-nano",
@@ -596,9 +718,9 @@
     "token_costs": "$0.20/$1.25 per 1M tokens",
     "vision": 1,
     "available": 1,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.4-pro": {
     "model": "gpt-5.4-pro",
@@ -616,10 +738,10 @@
     "token_costs": "$30.00/$180.00 per 1M tokens",
     "vision": 1,
     "available": 9,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.5": {
     "model": "gpt-5.5",
@@ -637,10 +759,10 @@
     "token_costs": "$5.00/$30.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.5-pro": {
     "model": "gpt-5.5-pro",
@@ -658,10 +780,10 @@
     "token_costs": "$30.00/$180.00 per 1M tokens",
     "vision": 1,
     "available": 9,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.6-sol": {
     "model": "gpt-5.6-sol",
@@ -679,15 +801,15 @@
     "token_costs": "$4.00/$20.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "background_mode": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.6-terra": {
     "model": "gpt-5.6-terra",
-    "alias": "terra",
+    "alias": "gpt56terra",
     "parent": "OpenAI",
     "model_category": "LLM",
     "family": "openai",
@@ -701,11 +823,11 @@
     "token_costs": "$2.00/$12.00 per 1M tokens",
     "vision": 1,
     "available": 5,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "background_mode": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-5.6-luna": {
     "model": "gpt-5.6-luna",
@@ -723,15 +845,15 @@
     "token_costs": "$0.20/$1.20 per 1M tokens",
     "vision": 1,
     "available": 1,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
     "background_mode": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-05"
+    "info_updated": "2026-11-30"
   },
   "gpt-6-astra": {
     "model": "gpt-6-astra",
-    "alias": "astra",
+    "alias": "gpt6astra",
     "parent": "OpenAI",
     "model_category": "LLM",
     "family": "openai",
@@ -745,14 +867,35 @@
     "token_costs": "$10.00/$50.00 per 1M tokens",
     "vision": 1,
     "available": 5,
+    "enabled": 0,
+    "reasoning": true,
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
+  },
+  "gpt-6.2-astra": {
+    "model": "gpt-6.2-astra",
+    "alias": "astra",
+    "parent": "OpenAI",
+    "model_category": "LLM",
+    "family": "openai",
+    "series": "gpt62",
+    "description": "GPT-6.2 Astra - Frontier reasoning model for coding, computer use, and professional work",
+    "data_cutoff_date": "2026-05-18",
+    "url": "https://api.openai.com/v1",
+    "apikey": "OPENAI_API_KEY",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "token_costs": "$8.00/$40.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
     "enabled": 1,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-6-sol": {
     "model": "gpt-6-sol",
-    "alias": "sol",
+    "alias": "gpt6sol",
     "parent": "OpenAI",
     "model_category": "LLM",
     "family": "openai",
@@ -766,10 +909,73 @@
     "token_costs": "$2.00/$10.00 per 1M tokens",
     "vision": 1,
     "available": 5,
+    "enabled": 0,
+    "reasoning": true,
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
+  },
+  "gpt-6.1-sol": {
+    "model": "gpt-6.1-sol",
+    "alias": "gpt61sol",
+    "parent": "OpenAI",
+    "model_category": "LLM",
+    "family": "openai",
+    "series": "gpt61",
+    "description": "GPT-6.1 Sol - Near-Astra performance for complex coding, computer use, and professional work at a lower cost",
+    "data_cutoff_date": "2026-04-30",
+    "url": "https://api.openai.com/v1",
+    "apikey": "OPENAI_API_KEY",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "token_costs": "$2.00/$10.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 0,
+    "reasoning": true,
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
+  },
+  "gpt-6.2-sol": {
+    "model": "gpt-6.2-sol",
+    "alias": "sol",
+    "parent": "OpenAI",
+    "model_category": "LLM",
+    "family": "openai",
+    "series": "gpt62",
+    "description": "GPT-6.2 Sol - Efficient reasoning model for everyday work, multistep agentic workflows, and coding",
+    "data_cutoff_date": "2026-06-01",
+    "url": "https://api.openai.com/v1",
+    "apikey": "OPENAI_API_KEY",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "token_costs": "$2.00/$10.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
     "enabled": 1,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
+  },
+  "gpt-6.1-terra": {
+    "model": "gpt-6.1-terra",
+    "alias": "terra",
+    "parent": "OpenAI",
+    "model_category": "LLM",
+    "family": "openai",
+    "series": "gpt61",
+    "description": "GPT-6.1 Terra - Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing",
+    "data_cutoff_date": "2026-06-01",
+    "url": "https://api.openai.com/v1",
+    "apikey": "OPENAI_API_KEY",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "token_costs": "$1.00/$5.00 per 1M tokens",
+    "vision": 1,
+    "available": 5,
+    "enabled": 1,
+    "reasoning": true,
+    "supports_temperature": false,
+    "info_updated": "2026-11-30"
   },
   "gpt-6-luna": {
     "model": "gpt-6-luna",
@@ -790,7 +996,7 @@
     "enabled": 1,
     "reasoning": true,
     "supports_temperature": false,
-    "info_updated": "2026-09-29"
+    "info_updated": "2026-11-30"
   },
   "gpt-5-mini": {
     "model": "gpt-5-mini",
@@ -809,9 +1015,9 @@
     "vision": 1,
     "websearch": 1,
     "available": 1,
-    "enabled": 1,
+    "enabled": 0,
     "supports_temperature": false,
-    "info_updated": "2026-09-05",
+    "info_updated": "2026-11-30",
     "image_generation": 1,
     "reasoning": true
   },
@@ -831,9 +1037,9 @@
     "token_costs": "$2.00/$6.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-07-12"
+    "info_updated": "2026-11-30"
   },
   "grok-4.7": {
     "model": "grok-4.7",
@@ -871,9 +1077,9 @@
     "token_costs": "$1.00/$2.00 per 1M tokens",
     "vision": 1,
     "available": 6,
-    "enabled": 1,
+    "enabled": 0,
     "reasoning": true,
-    "info_updated": "2026-05-23"
+    "info_updated": "2026-11-30"
   },
   "llama3.1:8b": {
     "model": "llama3.1:8b",
