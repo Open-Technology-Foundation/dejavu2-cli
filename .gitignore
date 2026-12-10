@@ -58,3 +58,5 @@ temp/
 .venv
 version_updater.py
 .archive/
+
+# CLAUDE files here are public-safe: no internal hostnames, IPs or credentials (git-commits.md)
