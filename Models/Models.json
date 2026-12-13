@@ -1035,10 +1035,10 @@
     "token_costs": "$0.25/$2.00 per 1M tokens",
     "vision": 1,
     "websearch": 1,
-    "available": 1,
+    "available": 0,
     "enabled": 0,
     "supports_temperature": false,
-    "info_updated": "2026-11-30",
+    "info_updated": "2026-12-13",
     "image_generation": 1,
     "reasoning": true
   },
